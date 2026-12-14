@@ -22,7 +22,7 @@
 		</data>
 		<key>Modules/Luckieverse.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		DGdw228rXSXx99g1hh7SQN5jl+k=
+		PF9t2nQ3TTXkIfWriD4srVEQoqw=
 		</data>
 		<key>Modules/Luckieverse.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>Modules/Luckieverse.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		gJZpIQEbGCHEZOGvuEHlt/vuRY4=
+		fUCr76PG5N11zwG5Zd3eVHklUuw=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -76,7 +76,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			T5Yst74wkb/QVrIeMAsl8dF9HCx2az9SWN/pJOBERIw=
+			SGyALuOH+JvGr40tgNfr0s9aSZZgAj+Yf81RlKuJMQg=
 			</data>
 		</dict>
 		<key>Modules/Luckieverse.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -104,7 +104,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8mi210xJsvVpxWnT6VNL+E6CUkh3z2RaBQzvS7nA4x0=
+			6oODbSxjF7Wh4Hshe40db6quUYimJGSSvaVXFrrq4lo=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
